@@ -1,5 +1,5 @@
 # 1.Problem Definition
-**Need Statement:** For an upcoming event in KLETECH, there is a need for a robot which can play musical instruments to entertain the audience.
+**Need Statement:** For an upcoming event in KLE TECH, there is a need for a robot which can play musical instruments to > entertain the audience.
 ## 1.1 Question and answer
 |Questions|Answers|Objective/Functions/Constraints|
 |---------|-------|-------------------------------|
@@ -61,6 +61,7 @@
 |9|Movement of arms must be smooth and in controlled manner so that it doesn't disturb elasticity of the spring|
 
 ## 2.2 Function tree
-   
+
+
 
  
