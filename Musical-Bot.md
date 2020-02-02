@@ -64,6 +64,7 @@
 ![Function Tree](https://github.com/Sushanth98SA/SAM/blob/master/Screenshot%20(3).png?raw=true)
 
 ## 2.3 Functional Clustering
+![Function Clustering](https://github.com/Sushanth98SA/SAM/blob/master/Screenshot%20(8).png?raw=true)
 
 
 
